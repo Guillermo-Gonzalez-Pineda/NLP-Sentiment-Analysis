@@ -1,0 +1,18 @@
+# Modelos entrenados
+*.pt
+*.pth
+*.pkl
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Datos
+*.csv
+corpus*.txt
+
+# OS
+.DS_Store
