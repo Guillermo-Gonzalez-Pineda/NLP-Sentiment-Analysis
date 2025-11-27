@@ -27,10 +27,10 @@ Implementación y comparación de 4 arquitecturas de Deep Learning para clasific
 ### Resultados
 | Modelo | Precisión |
 |--------|-----------|
-| Transformer | ~93% |
-| ElmanRNN | ~87% |
-| BengioNN | ~83% |
-| N-gramas | ~87% |
+| Transformer | ~91.09% |
+| ElmanRNN | ~87.03% |
+| BengioNN | ~89.16% |
+| N-gramas | ~93.37% |
 
 ---
 
